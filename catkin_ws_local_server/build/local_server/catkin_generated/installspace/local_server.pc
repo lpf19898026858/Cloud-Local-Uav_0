@@ -1,0 +1,8 @@
+prefix=/home/lpf/docker_shared/catkin_ws_local_server/install
+
+Name: local_server
+Description: Description of local_server
+Version: 0.1.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

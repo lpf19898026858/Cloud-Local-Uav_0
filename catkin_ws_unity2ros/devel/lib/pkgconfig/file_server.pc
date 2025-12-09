@@ -1,0 +1,8 @@
+prefix=/home/lpf/docker_shared/catkin_ws_unity2ros/devel
+
+Name: file_server
+Description: Description of file_server
+Version: 1.0.0
+Cflags: -I/home/lpf/docker_shared/catkin_ws_unity2ros/devel/include
+Libs: -L${prefix}/lib -lfile_services
+Requires: roscpp rospy std_msgs roslib message_runtime

@@ -1,0 +1,8 @@
+prefix=/home/lpf/docker_shared/catkin_ws_local_server/devel
+
+Name: dt_global_network_client
+Description: Description of dt_global_network_client
+Version: 0.1.0
+Cflags: -I/home/lpf/docker_shared/catkin_ws_local_server/src/dt_global_network_client/include
+Libs: -L${prefix}/lib 
+Requires: roscpp

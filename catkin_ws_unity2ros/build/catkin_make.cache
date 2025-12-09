@@ -1,0 +1,2 @@
+dt_common:dt_global_network_client:dt_launch:dt_local_network_client:dt_message_package:dt_message_packing_unpacking:dt_mission:dt_px4_control:file_server:show_real_time_trajectory
+-DCATKIN_DEVEL_PREFIX=/home/lpf/docker_shared/catkin_ws_unity2ros/devel -DCMAKE_INSTALL_PREFIX=/home/lpf/docker_shared/catkin_ws_unity2ros/install -G Unix Makefiles

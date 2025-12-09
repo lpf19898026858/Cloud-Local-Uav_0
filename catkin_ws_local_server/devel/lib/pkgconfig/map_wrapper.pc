@@ -1,0 +1,8 @@
+prefix=/home/lpf/docker_shared/catkin_ws_local_server/devel
+
+Name: map_wrapper
+Description: Description of map_wrapper
+Version: 0.1.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

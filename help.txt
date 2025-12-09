@@ -1,0 +1,20 @@
+Unity中指南
+PositionControl.cs
+Simulation Time=0
+Velocity Move=1
+Rotate Speed=1
+
+PoseStamped Publisher.cs
+Topic:/V_UAV_0/local_server/current_pose
+Published Frequency:50
+
+PoseStamped Subscriber.cs
+Topic:/V_UAV_0/control/cmd/local_position
+IsMove=false
+
+Ros中指南
+roslaunch dt_launch network_ros2unity.launch
+roslaunch dt_launch dtuav_0.launch 
+roslaunch ui_control ui_control.launch
+在ui界面输入100id
+link后才能控制 

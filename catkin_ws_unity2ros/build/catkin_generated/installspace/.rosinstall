@@ -1,0 +1,2 @@
+- setup-file:
+    local-name: /home/lpf/docker_shared/catkin_ws_unity2ros/install/setup.sh
