@@ -1,0 +1,2 @@
+cloud_common:dt_global_network_client:dt_message_package:dt_mission:image_processing:local_server:map_wrapper:message_pack:message_unpack:nlp_drone_control:ui_control:vlm_service
+-DCATKIN_DEVEL_PREFIX=/home/lpf/docker_shared/catkin_ws_local_server/devel -DCMAKE_INSTALL_PREFIX=/home/lpf/docker_shared/catkin_ws_local_server/install -G Unix Makefiles

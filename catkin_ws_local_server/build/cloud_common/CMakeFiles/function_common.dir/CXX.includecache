@@ -1,0 +1,24 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/include/cloud_common/function_common.h
+iostream
+-
+socket_data_common.h
+/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/include/cloud_common/socket_data_common.h
+
+/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/include/cloud_common/socket_data_common.h
+iostream
+-
+x2struct/x2struct.hpp
+-
+
+/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/src/function_common.cpp
+../include/cloud_common/function_common.h
+/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/include/cloud_common/function_common.h
+

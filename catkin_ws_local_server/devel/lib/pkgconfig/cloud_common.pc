@@ -1,0 +1,8 @@
+prefix=/home/lpf/docker_shared/catkin_ws_local_server/devel
+
+Name: cloud_common
+Description: Description of cloud_common
+Version: 0.1.0
+Cflags: -I/home/lpf/docker_shared/catkin_ws_local_server/devel/include -I/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/include
+Libs: -L${prefix}/lib 
+Requires: 

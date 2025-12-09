@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "/home/lpf/docker_shared/catkin_ws_local_server/devel/lib/ui_control/ui_control_node"
+  "/home/lpf/docker_shared/catkin_ws_local_server/devel/lib/ui_control/ui_control_node.pdb"
+  "CMakeFiles/ui_control_node.dir/include/ui_control/moc_main_window.cpp.o"
+  "CMakeFiles/ui_control_node.dir/include/ui_control/moc_qnode.cpp.o"
+  "CMakeFiles/ui_control_node.dir/qrc_images.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/log_in.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/main.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/main_window.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/moc_log_in.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/moc_r_uav_global_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/moc_r_uav_local_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/moc_v_uav_global_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/moc_v_uav_local_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/moc_vr_server_info.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/qnode.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/r_uav_global_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/r_uav_local_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/v_uav_global_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/v_uav_local_network.cpp.o"
+  "CMakeFiles/ui_control_node.dir/src/vr_server_info.cpp.o"
+  "include/ui_control/moc_main_window.cpp"
+  "include/ui_control/moc_qnode.cpp"
+  "qrc_images.cpp"
+  "src/moc_log_in.cpp"
+  "src/moc_r_uav_global_network.cpp"
+  "src/moc_r_uav_local_network.cpp"
+  "src/moc_v_uav_global_network.cpp"
+  "src/moc_v_uav_local_network.cpp"
+  "src/moc_vr_server_info.cpp"
+  "ui_log_in.h"
+  "ui_main_window.h"
+  "ui_r_uav_global_network.h"
+  "ui_r_uav_local_network.h"
+  "ui_v_uav_global_network.h"
+  "ui_v_uav_local_network.h"
+  "ui_vr_server_info.h"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/ui_control_node.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

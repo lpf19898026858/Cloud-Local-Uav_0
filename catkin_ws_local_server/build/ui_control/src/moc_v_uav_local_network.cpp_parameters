@@ -1,0 +1,15 @@
+-I/home/lpf/docker_shared/catkin_ws_local_server/src/ui_control/include
+-I/home/lpf/docker_shared/catkin_ws_local_server/devel/include
+-I/home/lpf/docker_shared/catkin_ws_local_server/src/cloud_common/include
+-I/opt/ros/noetic/include
+-I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp
+-I/usr/include
+-I/usr/include/opencv4
+-I/home/lpf/docker_shared/catkin_ws_local_server/build/ui_control
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_BUILD_SHARED_LIBS=1
+-DROS_PACKAGE_NAME="ui_control"
+-DROSCONSOLE_BACKEND_LOG4CXX
+-o
+/home/lpf/docker_shared/catkin_ws_local_server/build/ui_control/src/moc_v_uav_local_network.cpp
+/home/lpf/docker_shared/catkin_ws_local_server/src/ui_control/src/v_uav_local_network.h
